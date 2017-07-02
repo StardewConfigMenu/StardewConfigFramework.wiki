@@ -1,8 +1,9 @@
 Welcome to the StardewConfigFramework Wiki! Here are articles and guides to help modders get started with using the Framework.
 
-### Requirements
-
- - [SMAPI](https://github.com/Pathoschild/SMAPI/releases)
+## Requirements
+ - [An SMAPI Mod](http://stardewvalleywiki.com/Modding:Creating_a_SMAPI_mod)
+ - [StardewConfigFramework.dll](https://github.com/Juice805/StardewConfigFramework/releases)
+ - [Visual Studio](https://www.visualstudio.com)
  
 ### Mods Using StardewConfigFramework
 
