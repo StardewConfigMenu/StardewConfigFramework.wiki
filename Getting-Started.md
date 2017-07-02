@@ -8,3 +8,12 @@
  - [Visual Studio](https://www.visualstudio.com)
 
 ## Project Setup
+After [setting up an SMAPI mod](http://stardewvalleywiki.com/Modding:Creating_a_SMAPI_mod#Create_a_mod) there are a few quick steps to adding your mod to the Mod Config tab.
+
+### Add Project Reference
+First, we need to allow your project to reference the necessary classes.
+1. Open the project Solution in Visual Studio
+2. Right click the `References` option in the Solution Explorer, usually on the left side, and select `Edit References`.
+![Edit References](https://github.com/Juice805/StardewConfigFramework/blob/master/docs/editReferences.png)
+3. Select the `.Net Assembly` tab and browse for the downloaded `StardewConfigFramework.dll`. [Download here](https://github.com/Juice805/StardewConfigFramework/releases). Ensure the assembly file is selected with a check by the name.
+4. That's it! Hit OK, and you now have a reference to the Framework.
