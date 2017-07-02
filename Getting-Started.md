@@ -1,6 +1,6 @@
 ## Contents
- - [Requirements](#Requirements)
- - [Project Setup](#ProjectSetup)
+ - [Requirements](#requirements)
+ - [Project Setup](#project-setup)
 
 ## Requirements
  - [An SMAPI Mod](http://stardewvalleywiki.com/Modding:Creating_a_SMAPI_mod)
