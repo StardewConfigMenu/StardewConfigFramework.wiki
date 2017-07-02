@@ -22,25 +22,62 @@ First, we need to allow your project to reference the necessary classes.
 ### Add Dependencies to Manifest
 In order for the Framework to be accessed it must be loaded prior to your mod, to ensure this we will add StardewConfigFramework as a dependency. Add the following lines to your `manifest.json` file.
 
-    "Dependencies": [
-      { "UniqueID": "Juice805.StardewConfigMenu" }
-    ]
+```json
+"Dependencies": [
+    { "UniqueID": "Juice805.StardewConfigMenu" }
+]
+```
 
 For Example, your manifest may look like this:
 
+```json
+{
+    "Name": "Framework Example",
+    "Authour": "Juice805",
+    "Version": {
+        "MajorVersion": 1,
+        "MinorVersion": 0,
+        "PatchVersion": 0,
+        "Build": ""
+    },
+    "Description": "A short description of your app.",
+    "UniqueID": "You.ModID",
+    "EntryDll": "Example.dll",
+    "Dependencies": [
+    { "UniqueID": "Juice805.StardewConfigMenu" }
+    ]
+}
+```
+### The Code
+Congratulations! You have setup your project and are ready to do some actual work. To begin we will modify your `ModEntry` class by adding a few lines; if you used the SMAPI template your file will look similar to the following.
+
+```c#
+using System;
+using Microsoft.Xna.Framework;
+using StardewModdingAPI;
+using StardewModdingAPI.Events;
+using StardewValley;
+using StardewConfigFramework; // Add the framework
+
+namespace YourMod
+{
+    public class ModEntry: Mod
     {
-        "Name": "Framework Example",
-        "Authour": "Juice805",
-        "Version": {
-            "MajorVersion": 1,
-            "MinorVersion": 0,
-            "PatchVersion": 0,
-            "Build": ""
-        },
-        "Description": "A short description of your app.",
-        "UniqueID": "You.ModID",
-        "EntryDll": "Example.dll",
-        "Dependencies": [
-        { "UniqueID": "Juice805.StardewConfigMenu" }
-        ]
+        internal static IModSettingsFramework Options;
+
+        /*********
+        ** Public methods
+        *********/
+        /// <summary>The mod entry point, called after the mod is first loaded.</summary>
+        /// <param name="helper">Provides simplified APIs for writing mods.</param>
+        public override void Entry(IModHelper helper)
+        {
+            var Settings = IModSettingsFramework.Instance; // Access the menu shared instance
+            ModEntry.Options = new ModOptions(this); // Create a ModOptions object
+            Settings.AddModOptions(ModEntry.Options); // Add it to the menu
+
+            // Your Code goes here
+        }
     }
+}
+```
