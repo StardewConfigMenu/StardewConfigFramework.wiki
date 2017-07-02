@@ -1,9 +1,9 @@
 ## Contents
  - [Requirements](#requirements)
  - [Project Setup](#project-setup)
-   - [Add Project Reference](#add-project-reference)
-   - [Add Dependency to Manifest](#add-dependency-to-manifest)
-   - [Initialize ModOptions](initialize-modoptions)
+  - [Add Project Reference](#add-project-reference)
+  - [Add Dependency to Manifest](#add-dependency-to-manifest)
+  - [Initialize ModOptions](#initialize-modoptions)
 
 ## Requirements
  - [An SMAPI Mod](http://stardewvalleywiki.com/Modding:Creating_a_SMAPI_mod)
