@@ -1,6 +1,9 @@
 ## Contents
  - [Requirements](#requirements)
  - [Project Setup](#project-setup)
+   - [Add Project Reference](#add-project-reference)
+   - [Add Dependency to Manifest](#add-dependency-to-manifest)
+   - [Initialize ModOptions](initialize-modoptions)
 
 ## Requirements
  - [An SMAPI Mod](http://stardewvalleywiki.com/Modding:Creating_a_SMAPI_mod)
@@ -19,8 +22,8 @@ First, we need to allow your project to reference the necessary classes.
 ![Add Assembly](https://github.com/Juice805/StardewConfigFramework/blob/master/docs/addDLL.png)
 4. That's it! Hit OK, and you now have a reference to the Framework.
 
-### Add Dependencies to Manifest
-In order for the Framework to be accessed it must be loaded prior to your mod, to ensure this we will add StardewConfigFramework as a dependency. Add the following lines to your `manifest.json` file.
+### Add Dependency to Manifest
+For the Framework to be accessed it must be loaded before your mod, to ensure this, we will add StardewConfigFramework as a dependency. Add the following lines to your `manifest.json` file.
 
 ```json
 "Dependencies": [
@@ -48,7 +51,7 @@ For Example, your manifest may look like this:
     ]
 }
 ```
-### The Code
+### Initialize ModOptions
 Congratulations! You have setup your project and are ready to do some actual work. To begin we will modify your `ModEntry` class by adding a few lines; if you used the SMAPI template your file will look similar to the following.
 
 ```c#
@@ -63,7 +66,7 @@ namespace YourMod
 {
     public class ModEntry: Mod
     {
-        internal static IModSettingsFramework Options;
+        internal static ModOptions Options;
 
         /*********
         ** Public methods
@@ -81,3 +84,5 @@ namespace YourMod
     }
 }
 ```
+
+That's it! Your mod has a options menu! Check out other pages on the Wiki for detailed instructions on how to use the ModOptions object and each option individually
