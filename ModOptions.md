@@ -1,4 +1,4 @@
-#UNDER CONSTRUCTION
+# UNDER CONSTRUCTION
 
 This class is used to create a unique object for each mod. It is convenient to create a ModOptions object at the entry point of the mod and make a static reference for easy access in the rest of your mod files.
 
