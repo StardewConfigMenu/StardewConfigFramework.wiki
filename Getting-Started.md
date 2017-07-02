@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Contents
  - [Requirements](#Requirements)
  - [Project Setup](#ProjectSetup)
