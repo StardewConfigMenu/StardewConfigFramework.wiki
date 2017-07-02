@@ -14,7 +14,9 @@
 After [setting up an SMAPI mod](http://stardewvalleywiki.com/Modding:Creating_a_SMAPI_mod#Create_a_mod) there are a few quick steps to adding your mod to the Mod Config tab.
 
 ### Add Project Reference
-First, we need to allow your project to reference the necessary classes. __NOTE:__ These images are of the Mac client, although Windows has a similar process.
+First, we need to allow your project to reference the necessary classes. 
+
+__NOTE:__ These images are of the Mac client, although Windows has a similar process.
 
 __1.__ Open the project Solution in Visual Studio
 
