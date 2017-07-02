@@ -16,4 +16,5 @@ First, we need to allow your project to reference the necessary classes.
 2. Right click the `References` option in the Solution Explorer, usually on the left side, and select `Edit References`.
 ![Edit References](https://github.com/Juice805/StardewConfigFramework/blob/master/docs/editReferences.png)
 3. Select the `.Net Assembly` tab and browse for the downloaded `StardewConfigFramework.dll`. [Download here](https://github.com/Juice805/StardewConfigFramework/releases). Ensure the assembly file is selected with a check by the name.
+![Add Assembly](https://github.com/Juice805/StardewConfigFramework/blob/master/docs/addDLL.png)
 4. That's it! Hit OK, and you now have a reference to the Framework.
