@@ -74,7 +74,8 @@ namespace YourMod
 {
     public class ModEntry: Mod
     {
-        internal static ModOptions Options;
+
+        internal static ModOptions Options; // Static property for easy access
 
         /*********
         ** Public methods
