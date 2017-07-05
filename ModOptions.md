@@ -10,7 +10,7 @@ public class ModEntry: Mod
     public override void Entry(IModHelper helper)
     {
         var settingsFramework = IModSettingsFramework.Instance;
-        MyOptions = new ModOptions(this);
+        ModEntry.MyOptions = new ModOptions(this);
         settingsFramework.AddModOptions(MyOptions);
     }
 }
