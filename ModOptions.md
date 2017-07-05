@@ -1,6 +1,6 @@
 ## Usage
 
-Each mod should create only a single `ModOptions` instance. Good practice would be to create the object during the SMAPI `Entry()` method and assign it to a static property. The constructor must be passed the Mod object for logging and manifest information.
+Each mod should create only a single `ModOptions` instance. Good practice would be to create the object during the SMAPI `Entry()` method and assign it to a static property. The constructor must be passed the `Mod` object for logging and manifest information.
 
 ```c#
 public class ModEntry: Mod
