@@ -4,24 +4,24 @@ Each mod should create only a single `ModOptions` instance. Good practice would 
 
 ```c#
 public class ModEntry: Mod
-    {
-        internal static ModOptions MyOptions;
+{
+    internal static ModOptions MyOptions;
 
-	public override void Entry(IModHelper helper)
-	{
-            var settingsFramework = IModSettingsFramework.Instance;
-            MyOptions = new ModOptions(this);
-            settingsFramework.AddModOptions(MyOptions);
-        }
+    public override void Entry(IModHelper helper)
+    {
+        var settingsFramework = IModSettingsFramework.Instance;
+        MyOptions = new ModOptions(this);
+        settingsFramework.AddModOptions(MyOptions);
     }
+}
 ```
 
 Once you have created the static `ModOptions` object, you can begin adding to it anywhere.
 
 ```c#
 
-internal class myClass { 
-    
+internal class myClass 
+{ 
     internal myMethod() {
         var label = new ModOptionCategoryLabel("catlabel", "Category Label");
         ModEntry.MyOptions.AddModOption(label);
