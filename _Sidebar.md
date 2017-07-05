@@ -4,3 +4,9 @@
 
   - [ModOptions](./modoptions)
   - [Saving & Loading](./saving-&-loading)
+  - [Category Label](./category-label)
+  - [Trigger](./trigger)
+  - [Toggle](./toggle)
+  - [Stepper](./stepper)
+  - [Range](./range)
+  - [Selection](./selection)
