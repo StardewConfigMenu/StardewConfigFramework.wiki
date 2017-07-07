@@ -41,14 +41,14 @@ The mod can manually change the state of the checkbox by writing to the `Value` 
 ### Initializers
 
 ```c#
-public ModOptionStepper(string identifier, string labelText, decimal min, decimal max, decimal stepsize, decimal defaultSelection, DisplayType type = DisplayType.NONE, bool enabled = true)
+public ModOptionStepper(string identifier, string labelText, decimal min, decimal max, decimal stepsize, decimal defaultSelection, DisplayType type = DisplayType.NONE, bool enabled = true);
 ```
 
 ### Methods
 
 ```c#
-public void StepUp()
-public void StepDown()
+public void StepUp();
+public void StepDown();
 ```
 
 ### Properties
@@ -60,6 +60,6 @@ public decimal Value { get; set; }
 ### Events
 
 ```c#
-public delegate void ModOptionStepperHandler(string identifier, decimal currentValue)
-public event ModOptionStepperHandler ValueChanged
+public delegate void ModOptionStepperHandler(string identifier, decimal currentValue);
+public event ModOptionStepperHandler ValueChanged;
 ```
