@@ -56,12 +56,13 @@ public void Insert(int index, string identifier, string label);
 public void Add(string identifier, string label);
 public void Remove(string identifier);
 public bool Contains(string identifier);
-public int IndexOf(string label);
-public string IdentifierOf(string label);
-public int IndexOfIdentifier(string identifier);
-public string IdentifierOfIndex(int index);
+public int IndexOf(string identifier);
+public string IdentifierOf(int index);
 public string LabelOf(int index);
 public string LabelOf(string identifier);
+public int IndexOfLabel(string label);
+public string IdentifierOfLabel(string label);
+
 ```
 
 ### Properties
