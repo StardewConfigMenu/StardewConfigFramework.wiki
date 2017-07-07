@@ -41,6 +41,6 @@ public bool IsOn { get; set; }
 ### Events
 
 ```c#
-public delegate void ModOptionToggleHandler(string identifier, bool isOn);
+public delegate void ModOptionToggleHandler(string identifier, bool isOn)
 public event ModOptionToggleHandler ValueChanged
 ```
