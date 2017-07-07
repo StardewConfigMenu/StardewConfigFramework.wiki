@@ -17,7 +17,7 @@ ModOptionStepper myPlusMinus = new ModOptionStepper("mySetting", "Option Label",
 
 `min` is the minimum value of the Stepper and the basis for all values. For example, if an attempt is made to set the value of the stepper, the stepper will check if the new value is `min * stepsize * n`, where n is some multiple, and set the value to the closest matching value.
 
-`max` is the maximum value of the stepper. If `max` does not fall on `min * stepsize * n` the stepper will be set to the maximum when it is pushed passed the final valid multiple of `stepsize`. i.e with min = 0, max = 1, stepsize = 0.3: When the Plus button is pushed at 0.9 the value will be set to 1.0, even though it is not a multiple of `stepsize`.
+`max` is the maximum value of the stepper. If `max` does not fall on `min * stepsize * n` the stepper will be set to the maximum when it is pushed passed the final valid multiple of `stepsize`. i.e with min = 0, max = 1, stepsize = 0.3: When the Plus button is pushed at 0.9 the value will be set to 1.0, even though it is not a multiple of `stepsize`. Afterward, if Minus is clicked it will return to 0.9.
 
 The `type` argument decides which icon to display and requires a `DisplayType` enum value which currently includes:
 
