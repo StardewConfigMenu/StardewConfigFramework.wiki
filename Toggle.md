@@ -14,7 +14,7 @@ ModOptionToggle myCheckbox = new ModOptionToggle("mySetting", "Option Label");
 
 ### Reading/Modifying Values
 
-To read the checkbox value check the boolean `IsOn` property. If the checkbox is checked the value is `true`, unchecked is `false`.
+To read the checkbox value check the boolean `IsOn` property. If the checkbox is checked the value is `true`, unchecked is `false`. The event `ValueChanged` is triggered every time the `IsOn` property is _changed_, except on initialization.
 
 The mod can manually change the state of the checkbox by writing to the `IsOn` property or using the `Toggle()` method.
 
@@ -36,4 +36,11 @@ public void Toggle()
 
 ```c#
 public bool IsOn { get; set; }
+```
+
+### Events
+
+```c#
+public delegate void ModOptionToggleHandler(string identifier, bool isOn);
+public event ModOptionToggleHandler ValueChanged
 ```
