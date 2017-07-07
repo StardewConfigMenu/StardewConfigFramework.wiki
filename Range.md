@@ -1,1 +1,1 @@
-`ModOptionRange`
+`ModOptionRange` is available in the framework but not yet implemented into StardewConfigMenu. As such it is subject to changes.
