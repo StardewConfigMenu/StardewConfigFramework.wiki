@@ -1,3 +1,7 @@
+## Overview
+
+The `ModOptions` object is used to contain all of your `ModOption` objects in a single index-able location. It also allows for easy passing of data between your mod and the StardewConfigMenu mod which displays the components.
+
 ## Usage
 
 Each mod should create only a single `ModOptions` instance. Good practice would be to create the object during the SMAPI `Entry()` method and assign it to a static property. The constructor must be passed the `Mod` object for logging and manifest information.
