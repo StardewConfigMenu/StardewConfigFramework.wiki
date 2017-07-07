@@ -16,4 +16,4 @@ ModOptionToggle myCheckbox = (ModOptionToggle) myOptions.GetOptionWithIdentifier
 
 Where myOptions is the mod's `ModOptions` object. Now `myCheckbox` can be checked for the specific properties of the `ModOptionToggle` class.
 
-For more information on specific subclasses check their individual pages.
+For more information on specific subclasses of `ModOption` check their individual pages.
