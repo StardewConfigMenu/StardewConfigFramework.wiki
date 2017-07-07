@@ -7,7 +7,7 @@ Adding a `ModOptionCategoryLabel ` object to your menu displays a large Label wh
 ### Initializing
 
 ```c#
-ModOptionCategoryLabel myCheckbox = new ModOptionCategoryLabel("labelIdentifier", "Category Label");
+ModOptionCategoryLabel myLabel = new ModOptionCategoryLabel("labelIdentifier", "Category Label");
 ```
 
 `ModOptionCategoryLabel` initialization requires only an `identifier` and `label`.
