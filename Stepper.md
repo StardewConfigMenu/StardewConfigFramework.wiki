@@ -28,6 +28,8 @@ public enum DisplayType
 }
 ```
 
+If `PERCENT` is chosen a `%` will be displayed after the value, otherwise, only the value is shown.
+
 ### Reading/Modifying Values
 
 To read the checkbox value check the decimal `Value` property. The event `ValueChanged` is triggered every time the `Value` property is _changed_, except on initialization.
