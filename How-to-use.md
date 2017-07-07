@@ -15,6 +15,8 @@ ModOptionToggle newCheckbox = new ModOptionToggle("someSetting", "Label For Sett
 myOptions.AddModOption(newCheckbox);
 ```
 
+It is recommended modders keep the reference (`newCheckbox` in the example) to the `ModOption` for reading values or listening for changes. However, it is not required as they can be retrieved by identifier or index from the `ModOptions` object.
+
 When retrieving options back from a mod's `ModOptions` object they will be returned as a `ModOption` and will need to be cast as the proper subclass, usually, the modder will know what type to cast it as by referencing the `ModOption`'s Identifier property. For Example:
 
 ```c#
