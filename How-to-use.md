@@ -8,12 +8,19 @@ The first task your mod must do is connect to the StardewConfigMenu mod. This is
 After connecting, your mod must add options. The `ModOptions` object is your mod's container for all its options. It allows for easy transport between the StardewConfigMenu and your mod, as well as providing modders with an easy way to retrieve settings after they've been added. Only one `ModOptions` object should be made per mod, adding any subsequent `ModOptions` objects will replace the original object.
 
 ## ModOption
-The `ModOption` class is the base class for every type of option i.e. Toggle, Stepper, Dropdown etc. This base class cannot be created. When retrieving options back from a mod's `ModOptions` object they will be returned as a `ModOption` and will need to be cast as the proper subclass, usually, the modder will know what type to cast it as by referencing the `ModOption`'s Identifier property. For Example:
+The `ModOption` class is the base class for every type of option i.e. Toggle, Stepper, Dropdown etc. This base class cannot be created. Subclasses of `ModOption` are created such as `ModOptionToggle` and added to your `ModOptions` object. In the following examples myOptions is the mod's `ModOptions` object:
+
+```c#
+ModOptionToggle newCheckbox = new ModOptionToggle("someSetting", "Label For Setting");
+myOptions.AddModOption(newCheckbox);
+```
+
+When retrieving options back from a mod's `ModOptions` object they will be returned as a `ModOption` and will need to be cast as the proper subclass, usually, the modder will know what type to cast it as by referencing the `ModOption`'s Identifier property. For Example:
 
 ```c#
 ModOptionToggle myCheckbox = (ModOptionToggle) myOptions.GetOptionWithIdentifier("someSetting");
 ```
 
-Where myOptions is the mod's `ModOptions` object. Now `myCheckbox` can be checked for the specific properties of the `ModOptionToggle` class.
+Now `myCheckbox` can be checked for the specific properties of the `ModOptionToggle` class.
 
 For more information on specific subclasses of `ModOption` check their individual pages.
