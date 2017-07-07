@@ -10,7 +10,7 @@ Adding a `ModOptionSelection` object to your menu displays a Dropdown which expa
 ModOptionSelection myDropdown = new ModOptionSelection("mySetting", "Option Label");
 ```
 
-`ModOptionSelection ` initialization requires only an `identifier`, `label` but can be initialized with additional arguments `choices`, `defaultSelection` and the standard `enabled`. You will then want to add options using `ModOptionSelection.Choices.Add()`, and can then [add it to `ModOptions`](./modoptions#usage).
+`ModOptionSelection ` initialization requires only an `identifier`, `label` but can be initialized with additional arguments `choices`, `defaultSelection` and the standard `enabled`. You will then want to add options using [its methods](#methods), and can then [add it to `ModOptions`](./modoptions#usage).
 
 The `choices` argument is of type `ModSelectionOptionChoices` which has [its own section](#modselectionoptionchoices) at the end of this document. If you prefer to set up the choices prior to initializing the `ModOptionSelection` it can be created, added to, then passed into the initializer.
 
@@ -35,7 +35,7 @@ public ModOptionSelection(string identifier, string labelText,  ModSelectionOpti
 ```c#
 public ModSelectionOptionChoices Choices { get; }
 public int SelectionIndex { get; set; }
-public string Selection { get; }
+public string Selection { get; set; }
 ```
 
 ### Events
