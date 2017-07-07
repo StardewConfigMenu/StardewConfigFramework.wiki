@@ -10,7 +10,7 @@ Adding a `ModOptionCategoryLabel ` object to your menu displays a large Label wh
 ModOptionCategoryLabel myLabel = new ModOptionCategoryLabel("labelIdentifier", "Category Label");
 ```
 
-`ModOptionCategoryLabel` initialization requires only an `identifier` and `label`. You can then [ModOptions](./modoptions#usage).
+`ModOptionCategoryLabel` initialization requires only an `identifier` and `label`. You can then [add it to `ModOptions`](./modoptions#usage).
 
 ## Properties and Methods
 
