@@ -8,7 +8,6 @@ Adding a `ModOptionStepper` object to your menu displays a Plus/Minus Control wh
 
 ```c#
 ModOptionStepper myPlusMinus = new ModOptionStepper("mySetting", "Option Label", 0.0m, 100.0m, 5.0m, 50.0m);
-(string identifier, string labelText, decimal min, decimal max, decimal stepsize, decimal defaultValue, DisplayType type = DisplayType.NONE, bool enabled = true)
 ```
 
 `ModOptionStepper` initialization requires an `identifier`, `label`, a decimal `min`, decimal `max`, decimal `stepsize`, and a decimal `defaultValue` but can be initialized with additional arguments `type` and the standard `enabled`. You can then [add it to `ModOptions`](./modoptions#usage).
