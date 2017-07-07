@@ -47,4 +47,26 @@ public event ModOptionSelectionHandler ValueChanged;
 
 # ModSelectionOptionChoices
 
-To be added
+### Methods
+
+```c#
+public new string this[int key];
+public string this[string identifier];
+public void Insert(int index, string identifier, string label);
+public void Add(string identifier, string label);
+public void Remove(string identifier);
+public bool Contains(string identifier);
+public int IndexOf(string label);
+public string IdentifierOf(string label);
+public int IndexOfIdentifier(string identifier);
+public string IdentifierOfIndex(int index);
+public string LabelOf(int index);
+public string LabelOf(string identifier);
+```
+
+### Properties
+
+```c#
+public List<string> Identifiers { get; }
+public List<string> Labels { get; }
+```
