@@ -1,5 +1,5 @@
 ## Overview
-This page gives a broad overview of how to use this framework to insert your mod's options into the StardewConfigMenu.
+This page gives a broad overview of how to use this framework's objects to insert your mod's options into the StardewConfigMenu.
 
 ## IModSettingsFramework.Instance
 The first task your mod must do is connect to the StardewConfigMenu mod. This is done by [accessing the static reference](https://github.com/Juice805/StardewConfigMenu/wiki/modoptions#usage) to the running IModSettingsFramework instance. We can guarantee this Instance is running by ensuring StardewConfigMenu is [specified as a dependency for your mod](https://github.com/Juice805/StardewConfigMenu/wiki/getting-started#add-dependency-to-manifest).
