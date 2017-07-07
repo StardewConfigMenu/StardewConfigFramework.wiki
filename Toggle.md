@@ -10,7 +10,7 @@ Adding a `ModOptionToggle` object to your menu displays a Checkbox which can be 
 ModOptionToggle myCheckbox = new ModOptionToggle("mySetting", "Option Label");
 ```
 
-`ModOptionToggle` initialization requires only an `identifier` and `label`, but can be initialized with additional arguments `isOn` and the standard `enabled`.
+`ModOptionToggle` initialization requires only an `identifier` and `label`, but can be initialized with additional arguments `isOn` and the standard `enabled`. You can then [add it to `ModOptions`](./modoptions#usage).
 
 ### Reading/Modifying Values
 
