@@ -5,6 +5,8 @@ Welcome to the StardewConfigFramework Wiki! Here are articles and guides to help
  - [StardewConfigFramework.dll](https://github.com/Juice805/StardewConfigFramework/releases)
  - [Visual Studio](https://www.visualstudio.com)
  
+## [Get Started](./getting-started)
+
 ### Mods Using StardewConfigFramework
 
  - None yet! [But you can be the first!](./getting-started)
