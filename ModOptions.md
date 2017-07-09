@@ -48,16 +48,16 @@ public ModOptions(Mod mod);
 
 ```c#
 public static ModOptions LoadUserSettings(Mod mod);
-public static ModOptions LoadCharacterSettings(Mod mod, string farmerName)
+public static ModOptions LoadCharacterSettings(Mod mod, string farmerName);
 public void SaveUserSettings();
-public void SaveCharacterSettings(string farmerName)
+public void SaveCharacterSettings(string farmerName);
 public T GetOptionWithIdentifier<T>(string identifier) where T : ModOption;
 public ModOption GetOptionWithIdentifier(string identifier);
 public Type GetTypeOfIdentifier(string identifier);
 public ModOption RemoveAtIndex(int index);
 public ModOption RemoveModOptionWithIdentifier(string identifier);
 public void AddModOption(ModOption option);
-public void InsertModOption(ModOption option, int index)
+public void InsertModOption(ModOption option, int index);
 ```
 
 ### Properties
