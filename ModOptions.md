@@ -38,4 +38,35 @@ This will add a category label to the last position of your mods settings page. 
 
 ## Properties and Methods
 
-### UNDER CONSTRUCTION
+
+### Initializers
+
+```c#
+public ModOptions(Mod mod);
+```
+
+### Methods
+
+```c#
+public T GetOptionWithIdentifier<T>(string identifier) where T : ModOption;
+public ModOption GetOptionWithIdentifier(string identifier);
+public Type GetTypeOfIdentifier(string identifier);
+public ModOption RemoveAtIndex(int index);
+public ModOption RemoveModOptionWithIdentifier(string identifier);
+public void AddModOption(ModOption option);
+```
+
+### Properties
+
+```c#
+public IManifest modManifest { get; }
+public ISemanticVersion OptionsVersion;
+public IList<ModOption> List { get; }
+```
+
+### Events
+
+```c#
+public delegate void ModOptionStepperHandler(string identifier, decimal currentValue);
+public event ModOptionStepperHandler ValueChanged;
+```
