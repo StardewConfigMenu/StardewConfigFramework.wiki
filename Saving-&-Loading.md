@@ -13,7 +13,21 @@ myOptions.SaveUserSettings();
 `SaveUserSettings()` or `SaveCharacterSettings(string farmerName)` can be used to load configuration data. `SaveUserSettings` loads from `StardewConfig.json` in your mods folder, while `SaveCharacterSettings` loads from `StardewConfig-CHARACTERNAME.json` for loading individual game save options. Only one of these sets of options can be used at a time.
 
 ## Loading
-Loading from the config files is very simple. One method of loading save data is as follows
+Loading from the config files is very simple. One method of loading saved data is as follows
+
+In ModEntry:
+
+```c#
+Settings = IModSettingsFramework.Instance;
+var options = ModOptions.LoadUserSettings(this);
+Settings.AddModOptions(options);
+```
+
+`ModOptions.LoadUserSettings` will attempt to load from the `StardewConfig.json`, if nothing is found, an empty `ModOptions` object is created. `ModOptions.LoadCharacterSettings` can also be used to load specific character settings. 
+
+After retrieving a `ModOptions` object from the JSON file the version in which it was created can be checked. This allows modders to ensure valid config files between versions. Should the version be too low simply recreate a fresh `ModOptions` or fix the necessary options.
+
+Now that the saved `ModOptions` are loaded we can retrieve an individual `ModOption` with the following:
 
 ```c#
 var myOption = options.GetOptionWithIdentifier<ModOptionToggle>("myOption") ?? new ModOptionToggle("myOption", "My Label");
