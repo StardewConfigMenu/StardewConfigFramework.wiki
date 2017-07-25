@@ -1,7 +1,7 @@
 With StardewConfigFramework not only is the creation of options simple but saving and loading user configuration data is just as easy. This page will walk you through the basics.
 
 ## Saving
-Saving with StardewConfigFramework is done through SMAPI and is done using the `ModOptions` object.
+Saving with StardewConfigFramework is done through SMAPI using the `ModOptions` object.
 
 ```c#
 ModOptions myOptions = new ModOptions(myMod);
