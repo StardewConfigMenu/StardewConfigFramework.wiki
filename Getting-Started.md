@@ -18,7 +18,7 @@ First, we need to allow your project to reference the necessary classes. There a
 
 __NOTE:__ These images are of the Mac client, although Windows has a similar process.
 
-#### NuGet Package
+#### NuGet Package (RECOMMENDED)
 
 The [NuGet package](https://www.nuget.org/packages/Juice805.StardewConfigFramework/) makes it quick and easy to add the framework in Visual Studio.
 
