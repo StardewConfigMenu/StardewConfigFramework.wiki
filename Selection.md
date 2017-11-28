@@ -22,6 +22,22 @@ To read which dropdown value is selected check the string `Selection` which retu
 
 The mod can manually change the state of the checkbox by writing to the `Selection` or `SelectionIndex` properties. If the identifier string does exist the list or the index is out of range an exception will be thrown.
 
+### Hover Text
+
+To add hover text for the selected option simply assign a string dictionary to the `hoverTextDictionary` property.
+
+```c#
+myDropdown.hoverTextDictionary = new Dictionary<string, string>
+    {
+        { "choiceId1", "Hover Text Goes Here" }, 
+        { "choiceId2", "Hover text for Always Off" }
+    };
+
+// or
+myDropdown.hoverTextDictionary = new Dictionary<string, string>();
+myDropdown.hoverTextDictionary.Add("Identifier", "Hover Text");
+``` 
+
 ## Properties and Methods
 
 ### Initializers
@@ -36,6 +52,7 @@ public ModOptionSelection(string identifier, string labelText,  ModSelectionOpti
 public ModSelectionOptionChoices Choices { get; }
 public int SelectionIndex { get; set; }
 public string Selection { get; set; }
+public Dictionary<String, String> hoverTextDictionary { get; set; }
 ```
 
 ### Events
