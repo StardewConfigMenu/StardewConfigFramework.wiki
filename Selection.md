@@ -30,7 +30,7 @@ To add hover text for the selected option simply assign a string dictionary to t
 myDropdown.hoverTextDictionary = new Dictionary<string, string>
     {
         { "choiceId1", "Hover Text Goes Here" }, 
-        { "choiceId2", "Hover text for Always Off" }
+        { "choiceId2", "Hover text for another choice" }
     };
 
 // or
