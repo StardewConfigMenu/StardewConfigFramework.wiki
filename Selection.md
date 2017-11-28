@@ -52,7 +52,7 @@ public ModOptionSelection(string identifier, string labelText,  ModSelectionOpti
 public ModSelectionOptionChoices Choices { get; }
 public int SelectionIndex { get; set; }
 public string Selection { get; set; }
-public Dictionary<String, String> hoverTextDictionary { get; set; }
+public Dictionary<string, string> hoverTextDictionary { get; set; }
 ```
 
 ### Events
