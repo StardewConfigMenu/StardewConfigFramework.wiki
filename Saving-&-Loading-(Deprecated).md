@@ -1,3 +1,10 @@
+StardewConfigFramework has deprecated previous saving and loading methods in 2.0 in favor of using default SMAPI configs. Below will be examples how to accomplish saving & loading using SMAPI. Older framework versions can use the deprecated instructions below.
+
+
+
+# Deprecated
+### Please use SMAPI Methods for saving and loading configs. Use component initializers to load config settings.
+
 With StardewConfigFramework not only is the creation of options simple but saving and loading user configuration data is just as easy. This page will walk you through the basics.
 
 ## Saving
