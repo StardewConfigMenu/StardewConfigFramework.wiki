@@ -30,7 +30,7 @@ Helper.WriteConfig<ModConfig>(config);
 The config file has now been created! 
 
 ## Loading
-Loading from the config files is very simple. The following method uses the included SMAPI `Helper` method `ReadConfig` to load from the config JSON file, then use its properties an intial value for the option components.
+Loading from the config files is very simple. The following method uses the included SMAPI `Helper` method `ReadConfig` to load from the config JSON file, then use its properties an intial value for the option components. This example uses the ModConfig class from the [Saving](#Saving) section
 
 In ModEntry:
 
