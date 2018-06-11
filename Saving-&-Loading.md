@@ -1,7 +1,7 @@
-StardewConfigFramework has deprecated previous saving and loading methods in 1.1.0 in favor of using default SMAPI configs. Below will be examples how to accomplish saving & loading using SMAPI.
+StardewConfigFramework has deprecated previous saving and loading methods in 1.1.0 in favor of using default SMAPI configs. Below will be examples how to accomplish saving & loading using SMAPI. Their documentation is [here](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Config). 
 
 ## Saving
-Saving with your mod's configuration can be done through SMAPI config files. Their documentation is [here](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Config). 
+Saving with your mod's configuration can be done through SMAPI config files.
 
 ### Example
 In this example, we will create a ModConfig class with simple properties which correspond to our settings. We assign default values for fresh configurations.
