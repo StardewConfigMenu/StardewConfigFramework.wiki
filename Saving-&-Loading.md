@@ -25,7 +25,7 @@ Next, when we want to save our options we simply extract from our menu component
 myConfig.example = myOptions.GetOptionWithIdentifier<ModOptionToggle>("example").IsOn;
 
 // Helper is passed from SMAPI on mod load 
-Helper.WriteConfig<ModConfig>(config);
+Helper.WriteConfig<ModConfig>(myConfig);
 ```
 The config file has now been created! 
 
