@@ -12,7 +12,7 @@ ModOptionSelection myDropdown = new ModOptionSelection("mySetting", "Option Labe
 
 `ModOptionSelection` initialization requires only an `identifier`, `label` but can be initialized with additional arguments `choices`, `defaultSelection` and the standard `enabled`. You will then want to add options using [its methods](#methods), and can then [add it to `ModOptions`](./modoptions#usage).
 
-The `choices` argument is of type `ModSelectionOptionChoices` which has [its own section](#modselectionoptionchoices) at the end of this document. If it is left as default an empty `ModSelectionOptionChoices` will be assigned to `ModOptionSelection.Choices` to which choices can be added. If you prefer to set up the choices before initializing the `ModOptionSelection` it can be created, added to, then passed into the initializer.
+The `choices` argument is of type `ModSelectionOptionChoices` which has [its own section](#modselectionoptionchoices) at the end of this document. If it is left as default an empty `ModSelectionOptionChoices` will be assigned to `ModOptionSelection.Choices` to which choices can be added. If you prefer to set up the choices before initializing the `ModOptionSelection` it can be created, added to, then passed into the initializer. This is recommended when loading from a saved configuration to prevent triggering the ValueChanged event. 
 
 The `defaultSelection` argument allows for the selection of a choice at initialization. The index must be in the range of the choices argument. 
 
