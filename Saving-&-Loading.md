@@ -1,46 +1,45 @@
-StardewConfigFramework has deprecated previous saving and loading methods in 2.0 in favor of using default SMAPI configs. Below will be examples how to accomplish saving & loading using SMAPI. Older framework versions can use the deprecated instructions below.
-
-
-
-# Deprecated
-### Please use SMAPI Methods for saving and loading configs. Use component initializers to load config settings.
-
-With StardewConfigFramework not only is the creation of options simple but saving and loading user configuration data is just as easy. This page will walk you through the basics.
+StardewConfigFramework has deprecated previous saving and loading methods in 1.1.0 in favor of using default SMAPI configs. Below will be examples how to accomplish saving & loading using SMAPI.
 
 ## Saving
-Saving with StardewConfigFramework is done through SMAPI using the `ModOptions` object.
+Saving with your mod's configuration can be done through SMAPI config files. Their documentation is [here](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Config). 
 
+### Example
+In this example, we will create a ModConfig class with simple properties which correspond to our settings. We assign default values for fresh configurations.
 ```c#
-ModOptions myOptions = new ModOptions(myMod);
-// Add/Change Settings
-
-myOptions.SaveUserSettings();
+public class ModConfig {
+    public bool example = true;
+}
 ```
+In ModEntry:
+```c#
+Settings = IModSettingsFramework.Instance;
+var myOptions = new ModOptions(this);
+var myConfig = new ModConfig();
+Settings.AddModOptions(options);
 
-`SaveUserSettings()` or `SaveCharacterSettings(string farmerName)` can be used to load configuration data. `SaveUserSettings` loads from `StardewConfig.json` in your mods folder, while `SaveCharacterSettings` loads from `StardewConfig-CHARACTERNAME.json` for loading individual game save options. Only one of these sets of options can be used at a time.
+var checkbox = new ModOptionToggle("example", "Click Me!");
+myOptions.AddModOption(checkbox);
+```
+Next, when we want to save our options we simply extract from our menu components and assign them to the corresponding config property.
+```c#
+myConfig.example = myOptions.GetOptionWithIdentifier<ModOptionToggle>("example").IsOn;
+
+// Helper is passed from SMAPI on mod load 
+Helper.WriteConfig<ModConfig>(config);
+```
+The config file has now been created! 
 
 ## Loading
-Loading from the config files is very simple. One method of loading saved data is as follows
+Loading from the config files is very simple. The following method uses the included SMAPI `Helper` method `ReadConfig` to load from the config JSON file, then use its properties an intial value for the option components.
 
 In ModEntry:
 
 ```c#
 Settings = IModSettingsFramework.Instance;
-var options = ModOptions.LoadUserSettings(this);
+var myOptions = new ModOptions(this);
+var config = this.Helper.ReadConfig<ModConfig>();
 Settings.AddModOptions(options);
+
+var checkbox = new ModOptionToggle("example", "Click Me!", config.example);
+myOptions.AddModOption(checkbox);
 ```
-
-`ModOptions.LoadUserSettings` will attempt to load from the `StardewConfig.json`, if nothing is found, an empty `ModOptions` object is created. `ModOptions.LoadCharacterSettings` can also be used to load specific character settings. 
-
-After retrieving a `ModOptions` object from the JSON file the version in which it was created can be checked. This allows modders to ensure valid config files between versions. Should the version be too low simply recreate a fresh `ModOptions` or fix the necessary options.
-
-Now that the saved `ModOptions` are loaded we can retrieve an individual `ModOption` with the following:
-
-```c#
-var myOption = options.GetOptionWithIdentifier<ModOptionToggle>("myOption") ?? new ModOptionToggle("myOption", "My Label");
-options.AddModOption(disableDrop);
-```
-
-This method will retrieve the setting for the identifier `"myOption"` as a `ModOptionToggle` object or return null if the identifier is not found or is of a different type. If the load returns null a new `ModOptionToggle` will be created with the same identifier. The loaded or new ModOption is then added to the menu.
-
-It should be noted that when adding an item it will remove any other item with the same identifier. 
