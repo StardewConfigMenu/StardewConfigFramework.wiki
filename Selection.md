@@ -20,7 +20,7 @@ The `defaultSelection` argument allows for the selection of a choice at initiali
 
 To read which dropdown value is selected check the string `Selection` which returns the identifier or int `SelectionIndex` property. The event `ValueChanged` is triggered every time the selection is _changed_ through either `Selection` or `SelectionIndex` properties, except on initialization.
 
-The mod can manually change the state of the checkbox by writing to the `Selection` or `SelectionIndex` properties. If the identifier string does exist the list or the index is out of range an exception will be thrown.
+The mod can manually change the state of the dropdown by writing to the `Selection` or `SelectionIndex` properties. If the identifier string does exist the list or the index is out of range an exception will be thrown.
 
 ### Hover Text
 
