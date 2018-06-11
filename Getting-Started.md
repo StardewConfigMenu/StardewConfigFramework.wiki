@@ -101,3 +101,5 @@ namespace YourMod
 ```
 
 That's it! Your mod has a options menu! Check out other pages on the Wiki for detailed instructions on how to use the ModOptions object and each option individually
+
+### Warning: `IModSettingsFramework.Instance` can be `null` if the StardewConfigMenu has not been loaded yet which can happen if StardewConfigMenu is not a dependency of your mod or not installed by user. To allow for users to run your app without StardewConfigMenu UI you should check if it exists prior to adding options.
