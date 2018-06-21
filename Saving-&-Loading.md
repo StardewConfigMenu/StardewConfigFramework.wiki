@@ -22,7 +22,8 @@ myOptions.AddModOption(checkbox);
 ```
 Next, when we want to save our options we simply extract from our menu components and assign them to the corresponding config property.
 ```c#
-myConfig.example = myOptions.GetOptionWithIdentifier<ModOptionToggle>("example").IsOn;
+var myToggle = myOptions.GetOptionWithIdentifier<ModOptionToggle>("example")
+myConfig.example = myToggle.IsOn;
 
 // Helper is passed from SMAPI on mod load 
 Helper.WriteConfig<ModConfig>(myConfig);
