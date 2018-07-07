@@ -22,7 +22,7 @@ __NOTE:__ These images are of the Mac client, although Windows has a similar pro
 
 The [NuGet package](https://www.nuget.org/packages/Juice805.StardewConfigFramework/) makes it quick and easy to add the framework in Visual Studio.
 
-#### Download the DLL
+#### Download the DLL (ALTERNATIVE)
 
 __1.__ Open the project Solution in Visual Studio
 
