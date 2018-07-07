@@ -24,8 +24,8 @@ Once you have created the static `ModOptions` object, you can begin adding to it
 
 ```c#
 
-internal class myClass 
-{ 
+internal class myClass
+{
     internal myMethod() {
         var label = new ModOptionCategoryLabel("catlabel", "Category Label");
         ModEntry.MyOptions.AddModOption(label);

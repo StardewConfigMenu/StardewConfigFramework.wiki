@@ -2,7 +2,7 @@
 - [Getting Started](./getting-started)
 - [How to use](./how-to-use)
 
-  - [ModOptions](./modoptions)
+  - [Options Package](./options-package)
   - [Saving & Loading](./saving-&-loading)
   - [Category Label](./category-label)
   - [Trigger](./trigger)
