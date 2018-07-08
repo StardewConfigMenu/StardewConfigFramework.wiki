@@ -3,7 +3,7 @@
  - [Project Setup](#project-setup)
    - [Add Project Reference](#add-project-reference)
    - [Add Dependency to Manifest](#add-dependency-to-manifest)
-   - [Initialize ModOptions](#initialize-modoptions)
+   - [Initialize Options Package](#initialize-options-package)
 
 ## Requirements
  - [An SMAPI Mod](http://stardewvalleywiki.com/Modding:Creating_a_SMAPI_mod)
@@ -63,10 +63,10 @@ For Example, your manifest may look like this:
 
 For more update to date Manifest examples and properties [check the wiki](https://www.nexusmods.com/stardewvalley/mods/1312)
 
-### Initialize ModOptions
-Congratulations! You have setup your project and are ready to do some actual work. To begin we will modify your `ModEntry` class by adding a few lines. Notice in the example we add an event handler to `GameEvents.FirstUpdateTick` where we retrieve the menu reference and add the options; this is required as `Helper.ModRegistry.GetApi` cannot be called untill all mods `Entry` methods are called as explained on the [wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Integrations#Using_an_API).
+### Initialize Options Package
+Congratulations! You have setup your project and are ready to do some actual work. To begin we will modify your `ModEntry` class by adding a few lines. Notice in the example we add an event handler to `GameEvents.FirstUpdateTick` where we retrieve the menu reference and add the options; this is required as `Helper.ModRegistry.GetApi` cannot be called until all mods `Entry` methods are called as explained on the [wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Integrations#Using_an_API).
 
-There are multiple methods for packaging up your mod's options at this stage: For a mod with multiple option tabs and max configurability use a `TabbedOptionsPackage`, for simpler mods with a single tab it is recommended to use a `SimpleOptionsPackage` which contains convienence methods for a single tab. For the basic example we will use a `SimpleOptionsPackage`. For more information about the differences between the two packages [check the Options Package page](./options-package).
+There are multiple methods for packaging up your mod's options at this stage: For a mod with multiple option tabs and max configurability use a `TabbedOptionsPackage`, for simpler mods with a single tab it is recommended to use a `SimpleOptionsPackage` which contains convenience methods for a single tab. For the basic example we will use a `SimpleOptionsPackage`. For more information about the differences between the two packages [check the Options Package page](./options-package).
 
 ```c#
 using System;
