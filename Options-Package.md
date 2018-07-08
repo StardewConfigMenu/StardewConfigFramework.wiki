@@ -44,11 +44,9 @@ This will add a category label to the last position of your mods settings page. 
 ### Initializers
 
 ```c#
-public SimpleOptionsPackage(Mod mod);
-public TabbedOptionsPackage(Mod mod);
+SimpleOptionsPackage(Mod mod);
+TabbedOptionsPackage(Mod mod);
 ```
-
-### Methods
 
 #### TabbedOptionsPackage
 
