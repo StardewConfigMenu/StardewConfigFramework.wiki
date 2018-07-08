@@ -4,6 +4,7 @@
 Adding a `ConfigHeader` object to your menu displays a large Label which takes up an option slot on the page. It cannot be disabled, regardless of the value of `enabled`.
 
 ## Usage
+
 ### Initializing
 
 ```c#

@@ -3,6 +3,7 @@
 Adding a `ConfigRange` object to your menu displays a Slider Control which has a handle constrained to a linear range.
 
 ## Usage
+
 ### Initializing
 
 ```c#
