@@ -1,20 +1,21 @@
 ![Checkbox](https://github.com/Juice805/StardewConfigFramework/blob/master/docs/checkbox.png)
 
 ## Overview
-Adding a `ModOptionToggle` object to your menu displays a Checkbox which can be toggled on or off.
+Adding a `ConfigToggle` object to your menu displays a Checkbox which can be toggled on or off.
 
 ## Usage
+
 ### Initializing
 
 ```c#
-ModOptionToggle myCheckbox = new ModOptionToggle("mySetting", "Option Label");
+ConfigToggle myCheckbox = new ConfigToggle("mySetting", "Option Label");
 ```
 
-`ModOptionToggle` initialization requires only an `identifier` and `label`, but can be initialized with additional arguments `isOn` and the standard `enabled`. You can then [add it to `ModOptions`](./modoptions#usage).
+`ConfigToggle` initialization requires only an `identifier` and `label`, but can be initialized with additional arguments `isOn` and the standard `enabled`. You can then add it to an [ `OptionsTab`](./options-tab#usage).
 
 ### Reading/Modifying Values
 
-To read the checkbox value check the boolean `IsOn` property. If the checkbox is checked the value is `true`, unchecked is `false`. The event `ValueChanged` is triggered every time the `IsOn` property is _changed_, except on initialization.
+To read the checkbox value check the boolean `IsOn` property. If the checkbox is checked the value is `true`, unchecked is `false`. The event `StateDidChange` is triggered every time the `IsOn` property is _changed_, except on initialization.
 
 The mod can manually change the state of the checkbox by writing to the `IsOn` property or using the `Toggle()` method.
 
@@ -23,24 +24,23 @@ The mod can manually change the state of the checkbox by writing to the `IsOn` p
 ### Initializers
 
 ```c#
-public ModOptionToggle(string identifier, string labelText, bool isOn = true, bool enabled = true)
-```
-
-### Methods
-
-```c#
-public void Toggle()
+ConfigToggle(string identifier, string labelText, bool isOn = true, bool enabled = true)
 ```
 
 ### Properties
 
 ```c#
-public bool IsOn { get; set; }
+bool IsOn { get; set; }
+```
+
+### Methods
+
+```c#
+void Toggle();
 ```
 
 ### Events
 
 ```c#
-public delegate void ModOptionToggleHandler(string identifier, bool isOn)
-public event ModOptionToggleHandler ValueChanged
+event ToggleHandler StateDidChange;
 ```
