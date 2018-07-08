@@ -47,6 +47,10 @@ ConfigStepper(string identifier, string labelText, decimal min, decimal max, dec
 
 ```c#
 decimal Value { get; set; }
+decimal StepSize { get; }
+decimal Max { get; }
+decimal Min { get; }
+RangeDisplayType DisplayType { get; }
 bool CanStepUp { get; }
 bool CanStepDown { get; }
 ```
