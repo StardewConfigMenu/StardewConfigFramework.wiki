@@ -51,9 +51,9 @@ OptionsTab(string identifier, string label);
 ### Properties
 
 ```c#
-IOrderedDictionary<IConfigOption> Options;
-string Identifier;
-string Label;
+IOrderedDictionary<IConfigOption> Options { get; }
+string Identifier { get; }
+string Label { get; set; }
 ```
 
 ### Methods
