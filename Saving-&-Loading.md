@@ -45,6 +45,6 @@ Package = new SimpleOptionsPackage(this);
 Menu.AddOptionsPackage(Package);
 var config = this.Helper.ReadConfig<ModConfig>();
 
-var checkbox = new ModOptionToggle("example", "Click Me!", config.example);
+var checkbox = new ConfigToggle("example", "Click Me!", config.example);
 myOptions.AddModOption(checkbox);
 ```
