@@ -1,7 +1,7 @@
 ## Contents
  - [Requirements](#requirements)
  - [Project Setup](#project-setup)
-   - [Add Project Reference](#add-project-reference)
+   - [Add Framework Reference](#add-framework-reference)
    - [Add Dependency to Manifest](#add-dependency-to-manifest)
    - [Initialize Options Package](#initialize-options-package)
 
