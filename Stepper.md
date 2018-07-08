@@ -4,6 +4,7 @@
 Adding a `ConfigStepper` object to your menu displays a Plus/Minus Control which has two buttons which can be clicked to increase or decrease a number by a specified step size.
 
 ## Usage
+
 ### Initializing
 
 ```c#

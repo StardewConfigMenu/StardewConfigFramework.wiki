@@ -4,6 +4,7 @@
 Adding a `ConfigAction` object to your menu displays a Button which can be used to trigger actions in your mod.
 
 ## Usage
+
 ### Initializing
 
 ```c#

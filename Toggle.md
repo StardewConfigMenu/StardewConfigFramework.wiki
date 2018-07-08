@@ -4,6 +4,7 @@
 Adding a `ConfigToggle` object to your menu displays a Checkbox which can be toggled on or off.
 
 ## Usage
+
 ### Initializing
 
 ```c#
