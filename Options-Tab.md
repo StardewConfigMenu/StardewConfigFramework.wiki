@@ -24,7 +24,7 @@ public class ModEntry: Mod
         Menu.AddOptionsPackage(Package);
 
         // Add options to your package
-        AddModOptions(Package);
+        AddOptionsToPackage(Package);
     }
 }
 ```
@@ -32,7 +32,7 @@ public class ModEntry: Mod
 Once you have created the `IOptionsPackage` object, you can begin adding `OptionsTab` and options.
 
 ```c#
-private AddModOptions(IOptionsPackage package) {
+private AddOptionsToPackage(IOptionsPackage package) {
     var label = new ConfigHeader("catlabel", "Category Label");
     var tab = new OptionsTab("firstTab", "Main");
     tab.Options.Add(label);

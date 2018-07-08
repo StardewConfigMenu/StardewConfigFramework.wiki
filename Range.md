@@ -1,1 +1,1 @@
-`ModOptionRange` is available in the framework. This Page will be updated
+`ConfigRange` is available in the framework. This Page will be updated

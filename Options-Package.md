@@ -22,7 +22,7 @@ public class ModEntry: Mod
         Menu.AddOptionsPackage(Package);
 
         // Add options to your package
-        AddModOptions(Package);
+        AddOptionsToPackage(Package);
     }
 }
 ```
@@ -30,13 +30,13 @@ public class ModEntry: Mod
 Once you have created the `IOptionsPackage` object, you can begin adding tabs and options. `SimpleOptionsPackage` are initialized with 1 tab.
 
 ```c#
-private AddModOptions(IOptionsPackage package) {
+private AddOptionsToPackage(IOptionsPackage package) {
     var label = new ConfigHeader("catlabel", "Category Label");
     package.AddOption(label);
 }
 ```
 
-This will add a category label to the last position of your mods settings page. You will likely want to create references to each `ModOption` before adding them to `ModOptions` to allow for later modifications or reading user inputs. For more information on the individual `ModOption` classes, see their Wiki pages.
+This will add a category label to the last position of your mods settings page. For more information on the individual `ConfigOption` classes, see their Wiki pages.
 
 
 ## Properties and Methods
