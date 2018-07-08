@@ -54,7 +54,7 @@ TabbedOptionsPackage(Mod mod);
 
 ```c#
 IManifest ModManifest { get; }
-IOrderedDictionary<IOptionsTab> Tabs;
+IOrderedDictionary<IOptionsTab> Tabs { get; }
 ```
 
 #### SimpleOptionsPackage
