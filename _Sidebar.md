@@ -5,7 +5,7 @@
   - [Options Package](./options-package)
   - [Options Tab](./options-tab)
   - [Header](./header)
-  - [Trigger](./trigger)
+  - [Action](./action)
   - [Toggle](./toggle)
   - [Stepper](./stepper)
   - [Range](./range)
