@@ -10,7 +10,7 @@ Adding a `ConfigHeader` object to your menu displays a large Label which takes u
 ConfigHeader myHeader = new ConfigHeader("headerIdentifier", "Category Header");
 ```
 
-`ConfigHeader` initialization requires only an `identifier` and `label`. You can then [add it to an `OptionsTab`](./options-tab).
+`ConfigHeader` initialization requires only an `identifier` and `label`. You can then add it to an [`OptionsTab`](./options-tab).
 
 ### Initializers
 
