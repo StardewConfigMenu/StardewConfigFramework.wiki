@@ -64,7 +64,7 @@ For Example, your manifest may look like this:
 For more update to date Manifest examples and properties [check the wiki](https://www.nexusmods.com/stardewvalley/mods/1312)
 
 ### Initialize ModOptions
-Congratulations! You have setup your project and are ready to do some actual work. To begin we will modify your `ModEntry` class by adding a few lines.
+Congratulations! You have setup your project and are ready to do some actual work. To begin we will modify your `ModEntry` class by adding a few lines. Notice in the example we add an event handler to `GameEvents.FirstUpdateTick` where we retrieve the menu reference and add the options; this is require as `Helper.ModRegistry.GetApi` cannot be called untill all mods `Entry` methods are called as explained on the [wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Integrations#Using_an_API).
 
 There are multiple methods for packaging up your mod's options at this stage: For a mod with multiple option tabs and max configurability use a `TabbedOptionsPackage`, for simpler mods with a single tab it is recommended to use a `SimpleOptionsPackage` which contains convienence methods for a single tab. For the basic example we will use a `SimpleOptionsPackage`. For more information about the differences between the two packages [check the Options Package page](./options-package).
 
@@ -90,16 +90,18 @@ namespace YourMod
         /// <param name="helper">Provides simplified APIs for writing mods.</param>
         public override void Entry(IModHelper helper)
         {
-            var Menu = helper.ModRegistry.GetApi<IConfigMenu>("Juice805.StardewConfigMenu"); // Access the menu api through SMAPI
-            Package = new SimpleOptionsPackage(this); // Create an Options Package
-            Menu.AddOptionsPackage(Package); // Add it to the menu
+            GameEvents.FirstUpdateTick += AddPackageToMenu;
+        }
 
-            // Your Code goes here
+        void AddPackageToMenu(object sender, System.EventArgs e) {
+            Menu = Helper.ModRegistry.GetApi<IConfigMenu>("Juice805.StardewConfigMenu");
+            Package = new SimpleOptionsPackage(this);
+            Settings.AddOptionsPackage(Package);
+
+            // Add options to your package
         }
     }
 }
 ```
 
-That's it! Your mod has a options menu! Check out other pages on the Wiki for detailed instructions on how to use the ModOptions object and each option individually
-
-##### Warning: `IModSettingsFramework.Instance` can be `null` if the StardewConfigMenu has not been loaded yet which can happen if StardewConfigMenu is not a dependency of your mod or not installed by user. To allow for users to run your app without StardewConfigMenu UI you should check if it exists prior to adding options.
+That's it! Your mod has a page in the options menu! Check out other pages on the Wiki for detailed instructions on how to use the `IOptionPackage` objects and each option individually
