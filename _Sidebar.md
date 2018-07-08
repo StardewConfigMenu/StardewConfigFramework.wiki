@@ -3,10 +3,11 @@
 - [How to use](./how-to-use)
 
   - [Options Package](./options-package)
-  - [Saving & Loading](./saving-&-loading)
+  - [Options Tab](./options-tab)
   - [Header](./header)
   - [Trigger](./trigger)
   - [Toggle](./toggle)
   - [Stepper](./stepper)
   - [Range](./range)
   - [Selection](./selection)
+  - [Saving & Loading](./saving-&-loading)
