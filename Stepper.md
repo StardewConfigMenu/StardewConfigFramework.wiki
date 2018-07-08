@@ -10,7 +10,7 @@ Adding a `ConfigStepper` object to your menu displays a Plus/Minus Control which
 ConfigStepper myPlusMinus = new ConfigStepper("mySetting", "Option Label", 0.0m, 100.0m, 5.0m, 50.0m);
 ```
 
-`ConfigStepper` initialization requires an `identifier`, `label`, a decimal `min`, decimal `max`, decimal `stepsize`, and a decimal `defaultValue` but can be initialized with additional arguments `type` and the standard `enabled`. You can then [add it to `ModOptions`](./modoptions#usage).
+`ConfigStepper` initialization requires an `identifier`, `label`, a decimal `min`, decimal `max`, decimal `stepsize`, and a decimal `defaultValue` but can be initialized with additional arguments `type` and the standard `enabled`. You can then add it to an [`OptionsTab`](./options-tab#usage).
 
 `stepsize` determines the amount the value changes when clicking the Plus and Minus buttons.
 

@@ -13,4 +13,4 @@ An `OptionsTab` is added to an `IOptionsPackage` and contains `ConfigOption` obj
 ## ConfigOption
 The `ConfigOption` class is the base class for every type of option i.e. Toggle, Stepper, Dropdown etc. This base class cannot be created. Subclasses of `ConfigOption` are created such as `ConfigToggle` and added to an `OptionsTab` object.
 
-For more information on specific subclasses of `ModOption` check their individual pages.
+For more information on specific subclasses of `ConfigOption` check their individual pages.
