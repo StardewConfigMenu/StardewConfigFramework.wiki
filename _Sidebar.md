@@ -4,7 +4,7 @@
 
   - [Options Package](./options-package)
   - [Saving & Loading](./saving-&-loading)
-  - [Category Label](./category-label)
+  - [Header](./header)
   - [Trigger](./trigger)
   - [Toggle](./toggle)
   - [Stepper](./stepper)
