@@ -91,7 +91,7 @@ namespace YourMod
         void AddPackageToMenu(object sender, System.EventArgs e) {
             Menu = Helper.ModRegistry.GetApi<IConfigMenu>("Juice805.StardewConfigMenu");
             Package = new SimpleOptionsPackage(this);
-            Settings.AddOptionsPackage(Package);
+            Menu.AddOptionsPackage(Package);
 
             // Add options to your package
         }
